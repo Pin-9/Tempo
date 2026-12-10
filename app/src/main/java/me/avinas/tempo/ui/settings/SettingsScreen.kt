@@ -76,6 +76,7 @@ fun SettingsScreen(
     onNavigateToAppleMusicImport: (() -> Unit)? = null,
     onNavigateToYouTubeMusicImport: (() -> Unit)? = null,
     onNavigateToMusicoletImport: (() -> Unit)? = null,
+    onNavigateToAimpImport: (() -> Unit)? = null,
     onNavigateToExtensionImport: (() -> Unit)? = null,
     onNavigateToDesktop: () -> Unit = {},
     onNavigateToEnrichmentReport: (() -> Unit)? = null,
@@ -632,6 +633,14 @@ fun SettingsScreen(
                             title = stringResource(R.string.settings_import_musicolet),
                             subtitle = stringResource(R.string.settings_import_musicolet_desc),
                             onClick = { onNavigateToMusicoletImport?.invoke() },
+                        )
+
+                        HorizontalDivider(color = GlassBorderSoft)
+
+                        SettingsOption(
+                            title = stringResource(R.string.settings_import_aimp),
+                            subtitle = stringResource(R.string.settings_import_aimp_desc),
+                            onClick = { onNavigateToAimpImport?.invoke() },
                         )
 
                         HorizontalDivider(color = GlassBorderSoft)

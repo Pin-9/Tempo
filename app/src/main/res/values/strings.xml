@@ -1784,4 +1784,31 @@
     <string name="settings_cover_source_title">Preferred cover source</string>
     <string name="settings_cover_source_description">Choose which service to try first for album artwork. If no cover is found, Tempo falls back to other services automatically.</string>
     <string name="settings_cover_source_automatic">Automatic (default)</string>
+
+    <!-- AIMP history import -->
+    <string name="settings_import_aimp">Import AIMP library</string>
+    <string name="settings_import_aimp_desc">Import tracks and dated listening history from an AIMP SQLite database.</string>
+    <string name="aimp_import_intro_title">Import your AIMP music history</string>
+    <string name="aimp_import_intro_desc">Choose the MusicLibrary.db file exported or copied from AIMP. Tempo reads it locally and does not modify the source database.</string>
+    <string name="aimp_import_select_file">Choose MusicLibrary.db</string>
+    <string name="aimp_import_start">Import into Tempo</string>
+    <string name="aimp_import_estimation_note">AIMP counts a play after its completion threshold (about 60%). For a maximum estimate, Tempo multiplies the counted plays by the full track duration; it does not apply a 0.6 factor. Plays without an exact history date are reconstructed near the beginning of the known history, so their dates are approximate.</string>
+    <string name="aimp_import_working">Importing AIMP data…</string>
+    <string name="aimp_import_reading">Reading %1$s</string>
+    <string name="aimp_import_progress">Processed %1$d of %2$d · %3$d new tracks · %4$d plays added</string>
+    <string name="aimp_import_complete">AIMP import complete</string>
+    <string name="aimp_import_tracks_found">Tracks in AIMP: %1$d</string>
+    <string name="aimp_import_new_tracks">New Tempo tracks: %1$d</string>
+    <string name="aimp_import_history_rows">AIMP history rows: %1$d</string>
+    <string name="aimp_import_events_created">Plays added to Tempo: %1$d</string>
+    <string name="aimp_import_duplicates">Duplicates skipped: %1$d</string>
+    <string name="aimp_import_unmatched">History rows not matched to a track: %1$d</string>
+    <string name="aimp_import_invalid_dates">History rows with invalid dates: %1$d</string>
+    <string name="aimp_import_undated">Plays reconstructed without an exact date: %1$d</string>
+    <string name="aimp_import_max_time">Estimated maximum listening time: %1$s</string>
+    <string name="aimp_import_history_not_counted">History rows above AIMP playcount (not counted): %1$d</string>
+    <string name="aimp_import_done">Done</string>
+    <string name="aimp_import_failed">AIMP import failed</string>
+    <string name="aimp_import_try_again">Choose another file</string>
+
 </resources>

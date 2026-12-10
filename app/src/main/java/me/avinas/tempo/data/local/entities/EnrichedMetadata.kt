@@ -373,6 +373,7 @@ enum class GenreSource(val priority: Int) {
     SPOTIFY_ARTIST(1),  // Artist-level genres from Spotify (lowest priority)
     RECCOBEATS(2),      // Audio analysis based genres
     ITUNES(3),          // iTunes/Apple Music genre
+    AIMP(4),            // Track-level genre imported from the user's local AIMP library
     LASTFM(4),          // Last.fm user tags
     MUSICBRAINZ(5);     // MusicBrainz community curated (highest priority)
     

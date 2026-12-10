@@ -117,6 +117,8 @@ sealed class Screen(
 
     data object MusicoletImport : Screen("musicolet_import")
 
+    data object AimpImport : Screen("aimp_import")
+
     data object ExtensionImport : Screen("extension_import")
 
     data object DesktopLink : Screen("desktop_link")
@@ -336,6 +338,7 @@ fun AppNavigation(
                             onNavigateToAppleMusicImport = { navController.navigate(Screen.AppleMusicImport.route) },
                             onNavigateToYouTubeMusicImport = { navController.navigate(Screen.YouTubeMusicImport.route) },
                             onNavigateToMusicoletImport = { navController.navigate(Screen.MusicoletImport.route) },
+                            onNavigateToAimpImport = { navController.navigate(Screen.AimpImport.route) },
                             onNavigateToExtensionImport = { navController.navigate(Screen.ExtensionImport.route) },
                             onNavigateToDesktop = { navController.navigate(Screen.DesktopLink.route) },
                             onNavigateToEnrichmentReport = { navController.navigate(Screen.EnrichmentReport.route) },
@@ -393,6 +396,12 @@ fun AppNavigation(
 
                     composable(Screen.MusicoletImport.route) {
                         me.avinas.tempo.ui.musicolet.MusicoletImportScreen(
+                            onNavigateBack = { navController.popBackStack() },
+                        )
+                    }
+
+                    composable(Screen.AimpImport.route) {
+                        me.avinas.tempo.ui.aimp.AimpImportScreen(
                             onNavigateBack = { navController.popBackStack() },
                         )
                     }

@@ -1475,4 +1475,31 @@
     <string name="settings_cover_source_title">Предпочитаемый источник обложек</string>
     <string name="settings_cover_source_description">Выберите сервис, который будет опрашиваться первым для обложек альбомов. Если обложка не найдена, Tempo автоматически использует другие сервисы.</string>
     <string name="settings_cover_source_automatic">Автоматически (по умолчанию)</string>
+
+    <!-- Импорт истории AIMP -->
+    <string name="settings_import_aimp">Импорт из AIMP</string>
+    <string name="settings_import_aimp_desc">Импорт треков и истории прослушиваний из базы SQLite AIMP.</string>
+    <string name="aimp_import_intro_title">Импорт музыкальной истории AIMP</string>
+    <string name="aimp_import_intro_desc">Выбери файл MusicLibrary.db, экспортированный или скопированный из AIMP. Tempo прочитает его локально и не изменит исходную базу.</string>
+    <string name="aimp_import_select_file">Выбрать MusicLibrary.db</string>
+    <string name="aimp_import_start">Импортировать в Tempo</string>
+    <string name="aimp_import_estimation_note">AIMP засчитывает прослушивание после достижения своего порога (около 60%). Для максимальной оценки Tempo умножает число засчитанных включений на полную длительность трека — коэффициент 0,6 не применяется. Включения без точной даты восстанавливаются возле начала известной истории; их даты приблизительные.</string>
+    <string name="aimp_import_working">Импорт данных AIMP…</string>
+    <string name="aimp_import_reading">Чтение %1$s</string>
+    <string name="aimp_import_progress">Обработано %1$d из %2$d · новых треков: %3$d · добавлено прослушиваний: %4$d</string>
+    <string name="aimp_import_complete">Импорт AIMP завершён</string>
+    <string name="aimp_import_tracks_found">Треков в AIMP: %1$d</string>
+    <string name="aimp_import_new_tracks">Новых треков в Tempo: %1$d</string>
+    <string name="aimp_import_history_rows">Записей истории AIMP: %1$d</string>
+    <string name="aimp_import_events_created">Добавлено прослушиваний: %1$d</string>
+    <string name="aimp_import_duplicates">Пропущено дублей: %1$d</string>
+    <string name="aimp_import_unmatched">Не сопоставлено с треками: %1$d</string>
+    <string name="aimp_import_invalid_dates">Записей с некорректными датами: %1$d</string>
+    <string name="aimp_import_undated">Восстановлено включений без точной даты: %1$d</string>
+    <string name="aimp_import_max_time">Максимальное оценочное время: %1$s</string>
+    <string name="aimp_import_history_not_counted">Записей истории сверх счётчика AIMP (не засчитаны): %1$d</string>
+    <string name="aimp_import_done">Готово</string>
+    <string name="aimp_import_failed">Ошибка импорта AIMP</string>
+    <string name="aimp_import_try_again">Выбрать другой файл</string>
+
 </resources>

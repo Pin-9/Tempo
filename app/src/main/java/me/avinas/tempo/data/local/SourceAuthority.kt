@@ -12,7 +12,7 @@ package me.avinas.tempo.data.local
  *   90 — desktop satellite (real-time, second device)
  *   70 — first-party Spotify JSON / Deezer XLSX data exports
  *   65 — YouTube Music data-export JSON
- *   60 — other structured data exports
+ *   60 — other structured data exports, including timestamped AIMP library history
  *   55 — API "recently played" imports
  *   50 — Last.fm scrobbles / generic imports
  *   40 — reconstructed history (synthesized, lowest fidelity)
@@ -29,6 +29,7 @@ object SourceAuthority {
         source.contains("import.json") && source.contains("spotify") -> 70
         source.contains("import.xlsx") && source.contains("deezer") -> 70
         source.contains("import.json") && source.contains("youtube") -> 65
+        source.startsWith("com.aimp.player.import") -> 60
         source.contains("import.json") -> 60
         source.contains(".import") -> 55
         source.contains("import") -> 50
